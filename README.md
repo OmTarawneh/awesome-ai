@@ -206,6 +206,7 @@ The goal is signal, not completeness. Every resource here had to earn its place.
 - [Hugging Face Agents Course](https://huggingface.co/learn/agents-course) — Free, certificate available. Covers smolagents, LlamaIndex, LangGraph.
 - [Hugging Face MCP Course](https://huggingface.co/learn/mcp-course) — Model Context Protocol fundamentals.
 - [LangChain Academy](https://academy.langchain.com/) — Free courses on LangChain & LangGraph.
+- [ReMynd](https://remyndai.com) — Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ### Frameworks
 - [LangChain](https://python.langchain.com/) — The most popular LLM-app framework.
